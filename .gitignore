@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-*.egg-info/
-dist/
-build/
-.venv/
-downloads/
-.yupvid_session
-.env

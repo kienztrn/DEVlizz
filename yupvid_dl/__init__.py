@@ -1,1 +1,0 @@
-"""YupVid bulk video downloader."""
